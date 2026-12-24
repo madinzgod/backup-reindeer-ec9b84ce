@@ -6,7 +6,7 @@ it writes the single entry line and nothing else.
 
 import os
 
-ENTRY = "Regift — Santa's backup reindeer, returned twice, still in his original harness."
+ENTRY = "Dimothy — Rudolph's backup reindeer; his nose is more of a suggestion."
 
 
 def main():
